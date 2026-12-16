@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Folha de jornal com infográfico de barras e tesoura">
+  <rect width="240" height="240" fill="#8a5f36"/>
+  <g transform="rotate(-2 115 120)">
+    <rect x="30" y="22" width="170" height="196" fill="#f7f1de" stroke="#22201b" stroke-width="3"/>
+    <rect x="30" y="22" width="170" height="8" fill="#22201b"/>
+    <text x="115" y="62" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="21" fill="#22201b">BICICLETAS</text>
+    <text x="115" y="84" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" fill="#6e675a">por bairro</text>
+    <rect x="52" y="102" width="118" height="18" fill="#b3402a"/>
+    <rect x="52" y="128" width="98" height="18" fill="#1d6f5c"/>
+    <rect x="52" y="154" width="76" height="18" fill="#24507e"/>
+    <rect x="52" y="180" width="48" height="18" fill="#d98a1f"/>
+    <line x1="52" y1="98" x2="52" y2="204" stroke="#22201b" stroke-width="2.5"/>
+  </g>
+  <g transform="rotate(28 205 70)">
+    <path d="M196 18 L205 78 L214 18 Z" fill="#c9ccd1" stroke="#7d8288" stroke-width="2"/>
+    <circle cx="193" cy="96" r="13" fill="none" stroke="#b3402a" stroke-width="6"/>
+    <circle cx="219" cy="96" r="13" fill="none" stroke="#b3402a" stroke-width="6"/>
+  </g>
+  <g transform="rotate(-11 178 196)">
+    <rect x="126" y="182" width="104" height="30" fill="none" stroke="#1d6f5c" stroke-width="3.5"/>
+    <text x="178" y="204" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="16" letter-spacing="2" fill="#1d6f5c">APROVADO</text>
+  </g>
+</svg>
